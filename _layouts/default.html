@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   {% include head.html %}
-  <body>
+  <body{% if page.layout == 'post' %} class="post-page"{% endif %}>
     {% include nav.html %}
     <main class="container">
       {{ content }}
